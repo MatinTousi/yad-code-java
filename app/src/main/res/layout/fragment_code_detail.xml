@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".CodeDetailFragment">
+
+<TextView
+android:id="@+id/tvCodeTitle"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:textSize="24sp"
+android:textStyle="bold"
+android:layout_marginBottom="16dp"
+android:fontFamily="@font/vazir"
+tools:text="عنوان کد مثال" />
+
+    <TextView
+        android:id="@+id/tvCodeContent"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fontFamily="@font/jetbrainsmono_regular"
+        android:textSize="14sp"
+        android:textColor="#D4D4D4"
+        android:background="#1E1E1E"
+        android:textDirection="ltr"
+        android:layoutDirection="ltr"
+        android:gravity="start"
+        android:padding="12dp"
+        android:scrollbars="vertical" />
+
+    <TextView
+        android:id="@+id/tvOutput"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fontFamily="@font/vazir"
+        android:textSize="14sp"
+        android:background="#252526"
+        android:textColor="#FFFFFF"
+        android:textDirection="ltr"
+        android:layoutDirection="ltr"
+        android:gravity="start"
+        android:padding="12dp"
+        android:overScrollMode="always"
+        android:scrollbars="vertical" />
+
+    <Button
+        android:id="@+id/btnCopyCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/vazir"
+        android:text="کپی کد" />
+
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/vazir"
+        android:textSize="16sp"/>
+
+    <!-- ***** تغییرات در ImageView ***** -->
+<ImageView
+android:id="@+id/favoriteDetailIcon"
+android:layout_width="48dp"
+android:layout_height="48dp"
+android:src="@drawable/heart_empty"
+android:contentDescription="@string/favorite_icon_description"
+android:layout_gravity="end|bottom"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="16dp"
+    android:layout_marginBottom="0dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:background="?attr/selectableItemBackgroundBorderless"/>
+
+    <ImageView
+        android:id="@+id/shareIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/share"
+        android:contentDescription="share"/>
+
+    </LinearLayout>
