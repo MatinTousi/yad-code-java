@@ -1,4 +1,4 @@
-package com.example.yad_code;
+package com.example.yad_code.ui.favorites;
 
 import android.content.Context;
 import android.database.Cursor;

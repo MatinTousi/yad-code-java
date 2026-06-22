@@ -1,4 +1,4 @@
-package com.example.yad_code;
+package com.example.yad_code.ui.codedetail;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;
