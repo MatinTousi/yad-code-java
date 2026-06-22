@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyApplication"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorSurface">#1E1E1E</item>
+
+
+        <item name="colorOnSurface">#FFFFFF</item>
+        <item name="colorOnBackground">#FFFFFF</item>
+
+    </style>
+</resources>
